@@ -1,0 +1,329 @@
+{
+    "metadata": {
+        ".zattrs": {
+            "slide_properties": {
+                "bounds": [
+                    0,
+                    0,
+                    32584,
+                    30940
+                ],
+                "level_downsample": [
+                    1.0,
+                    2.0,
+                    4.0,
+                    7.999482936918304,
+                    15.997002201769844,
+                    31.986155496446525,
+                    63.90790795657106
+                ],
+                "level_shape": [
+                    [
+                        30940,
+                        32584
+                    ],
+                    [
+                        15470,
+                        16292
+                    ],
+                    [
+                        7735,
+                        8146
+                    ],
+                    [
+                        3868,
+                        4073
+                    ],
+                    [
+                        1934,
+                        2037
+                    ],
+                    [
+                        967,
+                        1019
+                    ],
+                    [
+                        484,
+                        510
+                    ]
+                ],
+                "magnification": null,
+                "mpp": 0.0888,
+                "n_level": 7,
+                "raw": "{\"openslide.level-count\": \"7\", \"openslide.level[0].downsample\": \"1\", \"openslide.level[0].height\": \"30940\", \"openslide.level[0].tile-height\": \"256\", \"openslide.level[0].tile-width\": \"256\", \"openslide.level[0].width\": \"32584\", \"openslide.level[1].downsample\": \"2\", \"openslide.level[1].height\": \"15470\", \"openslide.level[1].tile-height\": \"256\", \"openslide.level[1].tile-width\": \"256\", \"openslide.level[1].width\": \"16292\", \"openslide.level[2].downsample\": \"4\", \"openslide.level[2].height\": \"7735\", \"openslide.level[2].tile-height\": \"256\", \"openslide.level[2].tile-width\": \"256\", \"openslide.level[2].width\": \"8146\", \"openslide.level[3].downsample\": \"7.9994829369183043\", \"openslide.level[3].height\": \"3868\", \"openslide.level[3].tile-height\": \"256\", \"openslide.level[3].tile-width\": \"256\", \"openslide.level[3].width\": \"4073\", \"openslide.level[4].downsample\": \"15.997002201769844\", \"openslide.level[4].height\": \"1934\", \"openslide.level[4].tile-height\": \"256\", \"openslide.level[4].tile-width\": \"256\", \"openslide.level[4].width\": \"2037\", \"openslide.level[5].downsample\": \"31.986155496446525\", \"openslide.level[5].height\": \"967\", \"openslide.level[5].tile-height\": \"256\", \"openslide.level[5].tile-width\": \"256\", \"openslide.level[5].width\": \"1019\", \"openslide.level[6].downsample\": \"63.907907956571059\", \"openslide.level[6].height\": \"484\", \"openslide.level[6].tile-height\": \"256\", \"openslide.level[6].tile-width\": \"256\", \"openslide.level[6].width\": \"510\", \"openslide.quickhash-1\": \"cd706eb24aca725141a4733b0ee07b68712e552253f255d014e36a0c1cdbb1da\", \"openslide.vendor\": \"generic-tiff\", \"tiff.ResolutionUnit\": \"inch\", \"level-count\": \"7\", \"level[0].downsample\": \"1\", \"level[0].height\": \"30940\", \"level[0].tile-height\": \"256\", \"level[0].tile-width\": \"256\", \"level[0].width\": \"32584\", \"level[1].downsample\": \"2\", \"level[1].height\": \"15470\", \"level[1].tile-height\": \"256\", \"level[1].tile-width\": \"256\", \"level[1].width\": \"16292\", \"level[2].downsample\": \"4\", \"level[2].height\": \"7735\", \"level[2].tile-height\": \"256\", \"level[2].tile-width\": \"256\", \"level[2].width\": \"8146\", \"level[3].downsample\": \"7.9994829369183043\", \"level[3].height\": \"3868\", \"level[3].tile-height\": \"256\", \"level[3].tile-width\": \"256\", \"level[3].width\": \"4073\", \"level[4].downsample\": \"15.997002201769844\", \"level[4].height\": \"1934\", \"level[4].tile-height\": \"256\", \"level[4].tile-width\": \"256\", \"level[4].width\": \"2037\", \"level[5].downsample\": \"31.986155496446525\", \"level[5].height\": \"967\", \"level[5].tile-height\": \"256\", \"level[5].tile-width\": \"256\", \"level[5].width\": \"1019\", \"level[6].downsample\": \"63.907907956571059\", \"level[6].height\": \"484\", \"level[6].tile-height\": \"256\", \"level[6].tile-width\": \"256\", \"level[6].width\": \"510\", \"quickhash-1\": \"cd706eb24aca725141a4733b0ee07b68712e552253f255d014e36a0c1cdbb1da\", \"vendor\": \"generic-tiff\", \"ResolutionUnit\": \"inch\"}",
+                "shape": [
+                    30940,
+                    32584
+                ]
+            },
+            "spatialdata_attrs": {
+                "spatialdata_software_version": "0.4.0",
+                "version": "0.1"
+            },
+            "tile_spec": {
+                "tiles": {
+                    "base_downsample": 1.0,
+                    "base_level": 0,
+                    "height": 500,
+                    "mpp": 0.0888,
+                    "ops_downsample": 1.0,
+                    "ops_level": 0,
+                    "stride_height": 500,
+                    "stride_width": 500,
+                    "tissue_name": "tissues",
+                    "width": 500
+                }
+            }
+        },
+        ".zgroup": {
+            "zarr_format": 2
+        },
+        "images/.zgroup": {
+            "zarr_format": 2
+        },
+        "images/wsi_thumbnail/.zattrs": {
+            "multiscales": [
+                {
+                    "axes": [
+                        {
+                            "name": "c",
+                            "type": "channel"
+                        },
+                        {
+                            "name": "y",
+                            "type": "space"
+                        },
+                        {
+                            "name": "x",
+                            "type": "space"
+                        }
+                    ],
+                    "coordinateTransformations": [
+                        {
+                            "input": {
+                                "axes": [
+                                    {
+                                        "name": "c",
+                                        "type": "channel"
+                                    },
+                                    {
+                                        "name": "y",
+                                        "type": "space",
+                                        "unit": "unit"
+                                    },
+                                    {
+                                        "name": "x",
+                                        "type": "space",
+                                        "unit": "unit"
+                                    }
+                                ],
+                                "name": "cyx"
+                            },
+                            "output": {
+                                "axes": [
+                                    {
+                                        "name": "c",
+                                        "type": "channel"
+                                    },
+                                    {
+                                        "name": "y",
+                                        "type": "space",
+                                        "unit": "unit"
+                                    },
+                                    {
+                                        "name": "x",
+                                        "type": "space",
+                                        "unit": "unit"
+                                    }
+                                ],
+                                "name": "global"
+                            },
+                            "scale": [
+                                1.0,
+                                17.158504476040022,
+                                17.16028840820854
+                            ],
+                            "type": "scale"
+                        }
+                    ],
+                    "datasets": [
+                        {
+                            "coordinateTransformations": [
+                                {
+                                    "scale": [
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ],
+                                    "type": "scale"
+                                }
+                            ],
+                            "path": "0"
+                        }
+                    ],
+                    "metadata": {
+                        "omero": {
+                            "channels": [
+                                {
+                                    "label": 0
+                                },
+                                {
+                                    "label": 1
+                                },
+                                {
+                                    "label": 2
+                                }
+                            ]
+                        }
+                    },
+                    "name": "/images/wsi_thumbnail",
+                    "version": "0.4-dev-spatialdata"
+                }
+            ],
+            "omero": {
+                "channels": [
+                    {
+                        "label": 0
+                    },
+                    {
+                        "label": 1
+                    },
+                    {
+                        "label": 2
+                    }
+                ]
+            },
+            "spatialdata_attrs": {
+                "version": "0.2"
+            }
+        },
+        "images/wsi_thumbnail/.zgroup": {
+            "zarr_format": 2
+        },
+        "images/wsi_thumbnail/0/.zarray": {
+            "chunks": [
+                3,
+                1803,
+                1899
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dimension_separator": "/",
+            "dtype": "|u1",
+            "fill_value": 0,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                3,
+                1803,
+                1899
+            ],
+            "zarr_format": 2
+        },
+        "shapes/.zgroup": {
+            "zarr_format": 2
+        },
+        "shapes/tiles/.zattrs": {
+            "axes": [
+                "x",
+                "y"
+            ],
+            "coordinateTransformations": [
+                {
+                    "input": {
+                        "axes": [
+                            {
+                                "name": "x",
+                                "type": "space",
+                                "unit": "unit"
+                            },
+                            {
+                                "name": "y",
+                                "type": "space",
+                                "unit": "unit"
+                            }
+                        ],
+                        "name": "xy"
+                    },
+                    "output": {
+                        "axes": [
+                            {
+                                "name": "x",
+                                "type": "space",
+                                "unit": "unit"
+                            },
+                            {
+                                "name": "y",
+                                "type": "space",
+                                "unit": "unit"
+                            }
+                        ],
+                        "name": "global"
+                    },
+                    "type": "identity"
+                }
+            ],
+            "encoding-type": "ngff:shapes",
+            "spatialdata_attrs": {
+                "version": "0.2"
+            }
+        },
+        "shapes/tiles/.zgroup": {
+            "zarr_format": 2
+        },
+        "shapes/tissues/.zattrs": {
+            "axes": [
+                "x",
+                "y"
+            ],
+            "coordinateTransformations": [
+                {
+                    "input": {
+                        "axes": [
+                            {
+                                "name": "x",
+                                "type": "space",
+                                "unit": "unit"
+                            },
+                            {
+                                "name": "y",
+                                "type": "space",
+                                "unit": "unit"
+                            }
+                        ],
+                        "name": "xy"
+                    },
+                    "output": {
+                        "axes": [
+                            {
+                                "name": "x",
+                                "type": "space",
+                                "unit": "unit"
+                            },
+                            {
+                                "name": "y",
+                                "type": "space",
+                                "unit": "unit"
+                            }
+                        ],
+                        "name": "global"
+                    },
+                    "type": "identity"
+                }
+            ],
+            "encoding-type": "ngff:shapes",
+            "spatialdata_attrs": {
+                "version": "0.2"
+            }
+        },
+        "shapes/tissues/.zgroup": {
+            "zarr_format": 2
+        }
+    },
+    "zarr_consolidated_format": 1
+}

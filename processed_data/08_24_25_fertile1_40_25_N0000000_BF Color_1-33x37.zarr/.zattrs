@@ -1,0 +1,75 @@
+{
+    "slide_properties": {
+        "bounds": [
+            0,
+            0,
+            26228,
+            24310
+        ],
+        "level_downsample": [
+            1.0,
+            2.0,
+            3.9998354721948006,
+            7.999061002334097,
+            15.993051989730423,
+            31.986103979460847,
+            63.97220795892169
+        ],
+        "level_shape": [
+            [
+                24310,
+                26228
+            ],
+            [
+                12155,
+                13114
+            ],
+            [
+                6078,
+                6557
+            ],
+            [
+                3039,
+                3279
+            ],
+            [
+                1520,
+                1640
+            ],
+            [
+                760,
+                820
+            ],
+            [
+                380,
+                410
+            ]
+        ],
+        "magnification": null,
+        "mpp": 0.0888,
+        "n_level": 7,
+        "raw": "{\"openslide.level-count\": \"7\", \"openslide.level[0].downsample\": \"1\", \"openslide.level[0].height\": \"24310\", \"openslide.level[0].tile-height\": \"256\", \"openslide.level[0].tile-width\": \"256\", \"openslide.level[0].width\": \"26228\", \"openslide.level[1].downsample\": \"2\", \"openslide.level[1].height\": \"12155\", \"openslide.level[1].tile-height\": \"256\", \"openslide.level[1].tile-width\": \"256\", \"openslide.level[1].width\": \"13114\", \"openslide.level[2].downsample\": \"3.9998354721948006\", \"openslide.level[2].height\": \"6078\", \"openslide.level[2].tile-height\": \"256\", \"openslide.level[2].tile-width\": \"256\", \"openslide.level[2].width\": \"6557\", \"openslide.level[3].downsample\": \"7.9990610023340967\", \"openslide.level[3].height\": \"3039\", \"openslide.level[3].tile-height\": \"256\", \"openslide.level[3].tile-width\": \"256\", \"openslide.level[3].width\": \"3279\", \"openslide.level[4].downsample\": \"15.993051989730423\", \"openslide.level[4].height\": \"1520\", \"openslide.level[4].tile-height\": \"256\", \"openslide.level[4].tile-width\": \"256\", \"openslide.level[4].width\": \"1640\", \"openslide.level[5].downsample\": \"31.986103979460847\", \"openslide.level[5].height\": \"760\", \"openslide.level[5].tile-height\": \"256\", \"openslide.level[5].tile-width\": \"256\", \"openslide.level[5].width\": \"820\", \"openslide.level[6].downsample\": \"63.972207958921693\", \"openslide.level[6].height\": \"380\", \"openslide.level[6].tile-height\": \"256\", \"openslide.level[6].tile-width\": \"256\", \"openslide.level[6].width\": \"410\", \"openslide.quickhash-1\": \"e26774c495891faeb2dad86bb3a0f254fa9ac210d2a2d37761a187b6f3dc7456\", \"openslide.vendor\": \"generic-tiff\", \"tiff.ResolutionUnit\": \"inch\", \"level-count\": \"7\", \"level[0].downsample\": \"1\", \"level[0].height\": \"24310\", \"level[0].tile-height\": \"256\", \"level[0].tile-width\": \"256\", \"level[0].width\": \"26228\", \"level[1].downsample\": \"2\", \"level[1].height\": \"12155\", \"level[1].tile-height\": \"256\", \"level[1].tile-width\": \"256\", \"level[1].width\": \"13114\", \"level[2].downsample\": \"3.9998354721948006\", \"level[2].height\": \"6078\", \"level[2].tile-height\": \"256\", \"level[2].tile-width\": \"256\", \"level[2].width\": \"6557\", \"level[3].downsample\": \"7.9990610023340967\", \"level[3].height\": \"3039\", \"level[3].tile-height\": \"256\", \"level[3].tile-width\": \"256\", \"level[3].width\": \"3279\", \"level[4].downsample\": \"15.993051989730423\", \"level[4].height\": \"1520\", \"level[4].tile-height\": \"256\", \"level[4].tile-width\": \"256\", \"level[4].width\": \"1640\", \"level[5].downsample\": \"31.986103979460847\", \"level[5].height\": \"760\", \"level[5].tile-height\": \"256\", \"level[5].tile-width\": \"256\", \"level[5].width\": \"820\", \"level[6].downsample\": \"63.972207958921693\", \"level[6].height\": \"380\", \"level[6].tile-height\": \"256\", \"level[6].tile-width\": \"256\", \"level[6].width\": \"410\", \"quickhash-1\": \"e26774c495891faeb2dad86bb3a0f254fa9ac210d2a2d37761a187b6f3dc7456\", \"vendor\": \"generic-tiff\", \"ResolutionUnit\": \"inch\"}",
+        "shape": [
+            24310,
+            26228
+        ]
+    },
+    "spatialdata_attrs": {
+        "spatialdata_software_version": "0.4.0",
+        "version": "0.1"
+    },
+    "tile_spec": {
+        "tiles": {
+            "base_downsample": 1.0,
+            "base_level": 0,
+            "height": 500,
+            "mpp": 0.0888,
+            "ops_downsample": 1.0,
+            "ops_level": 0,
+            "stride_height": 500,
+            "stride_width": 500,
+            "tissue_name": "tissues",
+            "width": 500
+        }
+    }
+}
